@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T06:20:21.304Z",
+ "actualizado": "2026-12-16T21:31:09.882Z",
  "ipc": [
   {
    "mes": "2023-01",
@@ -184,6 +184,10 @@
   {
    "mes": "2026-10",
    "variacion": 2.2
+  },
+  {
+   "mes": "2026-11",
+   "variacion": 1.5
   }
  ],
  "blue": [
@@ -424,14 +428,14 @@
   },
   {
    "mes": "2026-12",
-   "promedio_venta": 1671,
+   "promedio_venta": 1673,
    "cierre_venta": 1705
   }
  ],
  "blue_hoy": {
-  "fecha": "2026-12-16T05:48:00.000Z",
-  "compra": 1685,
-  "venta": 1705
+  "fecha": "2026-12-16T21:05:00.000Z",
+  "compra": 1680,
+  "venta": 1700
  },
  "ripte": [
   {
